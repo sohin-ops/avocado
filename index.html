@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>avocado.green — everything avocado, all in one place</title>
+<meta name="description" content="Recipes, ripeness tips, and a healthy obsession with the world's best fruit. (Yes, it's a berry.)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Mattress redirect: captures misdirected buyer-intent traffic. -->
+<!-- Wire the data-amazon term to a mattress retailer once approved, or swap href for a direct mattress-brand affiliate link. -->
+<div class="redirect-bar">
+  Looking for the Avocado mattress? <a href="#" data-amazon="avocado green mattress">Find mattresses here →</a>
+</div>
+
+<nav>
+  <a class="nav-logo" href="index.html"><span>avo</span>cado.green</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="blog.html">Articles</a></li>
+    <li><a href="index.html#ripeness">Ripeness</a></li>
+    <li><a href="index.html#ebook">Free Ebook</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-eyebrow">established since the aztecs · avocado.green</div>
+  <h1 class="hero-title">Avo<span>cado</span><br>.green</h1>
+  <p class="hero-subtitle">Everything avocado, all in one place.<br>Yes, we know it's technically a berry.</p>
+  <a href="blog.html" class="hero-cta">Read the articles ↓</a>
+</section>
+
+<div class="layout">
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main>
+    <!-- RIPENESS CHECKER -->
+    <div class="block" id="ripeness">
+      <div class="section-label">interactive</div>
+      <h2 class="section-title">Is it ripe yet?</h2>
+      <p class="section-desc" style="margin-bottom:2rem;">Click the avocado to squeeze it. Science not guaranteed, vibes excellent.</p>
+      <div style="display:flex; gap:2rem; align-items:center; flex-wrap:wrap;">
+        <div id="avoBtn" onclick="squeezeAvo()" role="button" tabindex="0" aria-label="Squeeze avocado to check ripeness" style="cursor:pointer; user-select:none;">
+          <svg id="avocadoSVG" width="130" height="170" viewBox="0 0 180 230" fill="none">
+            <ellipse id="avoSkin" cx="90" cy="135" rx="60" ry="82" fill="#2D5A1B"/>
+            <ellipse id="avoFlesh" cx="90" cy="138" rx="46" ry="68" fill="#C8E6A0"/>
+            <ellipse id="avoPit" cx="90" cy="143" rx="24" ry="28" fill="#8B5E3C"/>
+            <ellipse cx="84" cy="137" rx="7" ry="8" fill="rgba(255,255,255,0.18)"/>
+            <ellipse cx="90" cy="57" rx="14" ry="22" fill="#3A7022"/>
+            <ellipse cx="90" cy="54" rx="8" ry="6" fill="#2D5A1B"/>
+          </svg>
+        </div>
+        <div>
+          <div id="ripenessLabel" style="font-family:'Playfair Display',serif; font-size:1.8rem; font-weight:700; color:var(--skin); min-height:2.4rem;">Not squeezed yet</div>
+          <div id="ripenessSub" style="font-size:11px; color:#999; text-transform:uppercase; letter-spacing:0.1em; margin:0.25rem 0 1rem;">Give it a press</div>
+          <div style="width:240px; height:9px; background:#ddf0c5; border-radius:99px; overflow:hidden;">
+            <div id="meterFill" style="height:100%; width:0%; border-radius:99px; background:var(--leaf); transition:width 0.5s cubic-bezier(.4,0,.2,1), background-color 0.5s;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LATEST ARTICLES TEASER -->
+    <div class="block">
+      <div class="section-label">the good stuff</div>
+      <h2 class="section-title">Fresh from the kitchen</h2>
+      <p class="section-desc" style="margin-bottom:2rem;">Recipes, storage hacks, and avocado deep-dives. <a href="blog.html" style="color:var(--leaf);">See all articles →</a></p>
+      <div class="post-grid">
+        <a class="post-card draft" href="articles/how-to-ripen-avocado-fast.html">
+          <div class="post-card-img">🥑</div>
+          <div class="post-card-body">
+            <span class="post-card-tag">Storage</span>
+            <div class="post-card-title">How to ripen an avocado fast</div>
+            <div class="post-card-excerpt">The paper-bag trick, the oven myth, and what actually works.</div>
+          </div>
+        </a>
+        <a class="post-card draft" href="articles/how-to-store-cut-avocado.html">
+          <div class="post-card-img">🔪</div>
+          <div class="post-card-body">
+            <span class="post-card-tag">Storage</span>
+            <div class="post-card-title">How to store a cut avocado</div>
+            <div class="post-card-excerpt">Stop the brown. Six methods tested, ranked honestly.</div>
+          </div>
+        </a>
+        <a class="post-card draft" href="articles/perfect-guacamole.html">
+          <div class="post-card-img">🥣</div>
+          <div class="post-card-body">
+            <span class="post-card-tag">Recipe</span>
+            <div class="post-card-title">The only guacamole recipe you need</div>
+            <div class="post-card-excerpt">No sour cream. No tomato. No arguments.</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===================== SIDEBAR / AD ZONE ===================== -->
+  <aside class="sidebar">
+    <!-- Affiliate product cards: earn from day 1, no network approval needed. -->
+    <!-- Edit data-amazon search terms; the tag auto-attaches once you set AMAZON_TAG in site.js -->
+    <div class="ad-unit">
+      <div class="ad-unit-label">Avocado gear we like</div>
+      <a class="product-card" href="#" data-amazon="avocado keeper saver">
+        <div class="product-thumb">🥑</div>
+        <div class="product-name">Avocado keeper</div>
+        <div class="product-cta">Check price →</div>
+      </a>
+      <a class="product-card" href="#" data-amazon="avocado slicer tool 3 in 1">
+        <div class="product-thumb">🔪</div>
+        <div class="product-name">3-in-1 slicer tool</div>
+        <div class="product-cta">Check price →</div>
+      </a>
+      <a class="product-card" href="#" data-amazon="molcajete guacamole bowl">
+        <div class="product-thumb">🥣</div>
+        <div class="product-name">Stone molcajete bowl</div>
+        <div class="product-cta">Check price →</div>
+      </a>
+    </div>
+
+    <!-- AdSense slot: swap this placeholder for your AdSense unit once approved (needs content + traffic first). -->
+    <div class="ad-unit">
+      <div class="ad-unit-label">Advertisement</div>
+      <div class="adsense-slot">Ad slot ready —<br>paste AdSense code here<br>after approval</div>
+    </div>
+  </aside>
+</div>
+
+<!-- EMAIL CAPTURE BAND -->
+<section class="ebook-band" id="ebook">
+  <div class="ebook-inner">
+    <div style="display:flex; justify-content:center;">
+      <div class="ebook-cover">
+        <div class="ebook-cover-label">free ebook</div>
+        <div class="ebook-cover-title">The Avocado<br>Cookbook</div>
+        <div class="ebook-cover-sub">13 recipes · guac, toast,<br>salads &amp; more</div>
+        <div class="ebook-cover-emoji">🥑</div>
+      </div>
+    </div>
+    <div>
+      <div class="section-label">free · just add your email</div>
+      <h2 class="section-title">Get all 13 recipes, free.</h2>
+      <p class="section-desc">The perfect guac was just the start. Drop your email and we'll send the full cookbook — plus the occasional very important avocado update.</p>
+      <form class="signup-form" id="signupForm">
+        <input type="email" id="emailInput" class="signup-input" placeholder="you@email.com" required aria-label="Email address">
+        <button type="submit" class="signup-btn">Send me the ebook</button>
+      </form>
+      <p class="signup-note" id="signupNote">No spam. Unsubscribe anytime. We just really like avocados.</p>
+      <div class="signup-stats"><span class="stat-dot"></span><span id="signupCount">0</span>&nbsp;avocado lovers have joined so far</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">avocado.green</div>
+  <div class="footer-sub">100% avocado. 0% regrets.</div>
+  <ul class="footer-links">
+    <li><a href="blog.html">Articles</a></li>
+    <li><a href="index.html#ripeness">Ripeness</a></li>
+    <li><a href="index.html#ebook">Free Ebook</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+  <div class="tip-jar">
+    <!-- Replace # with your Ko-fi / Buy Me a Coffee URL -->
+    <a href="#">🥑 Buy us an avocado</a>
+  </div>
+  <p class="affiliate-disclosure">
+    As an Amazon Associate we earn from qualifying purchases. avocado.green contains affiliate links, which means we may earn a commission if you click through and make a purchase — at no extra cost to you. We only recommend things we'd actually put on our own toast.
+  </p>
+</footer>
+
+<script src="site.js"></script>
+<script>
+  /* Ripeness checker (homepage only) */
+  const stages = [
+    { label: "Rock hard", sub: "Absolutely not. Wait 3 days.", pct: 8, color: "#A8D070" },
+    { label: "Still firm", sub: "Getting warmer. Try tomorrow.", pct: 25, color: "#8CC050" },
+    { label: "Getting there…", sub: "Check again tonight.", pct: 45, color: "#7DB84A" },
+    { label: "Almost perfect", sub: "Tomorrow morning. You've got this.", pct: 68, color: "#5A9E30" },
+    { label: "PERFECTLY RIPE", sub: "Stop reading. Go eat it. NOW.", pct: 92, color: "#2D5A1B" },
+    { label: "Overripe", sub: "Time for guacamole. No shame.", pct: 100, color: "#8B5E3C" }
+  ];
+  let pressCount = 0;
+  function squeezeAvo() {
+    pressCount++;
+    const idx = (pressCount - 1) % stages.length;
+    const s = stages[idx];
+    document.getElementById('ripenessLabel').textContent = s.label;
+    document.getElementById('ripenessSub').textContent = s.sub;
+    document.getElementById('meterFill').style.width = s.pct + '%';
+    document.getElementById('meterFill').style.backgroundColor = s.color;
+    const skin = document.getElementById('avoSkin'), flesh = document.getElementById('avoFlesh'), pit = document.getElementById('avoPit');
+    if (idx < 2) { skin.setAttribute('fill','#1E4012'); flesh.setAttribute('fill','#A8C87A'); pit.setAttribute('fill','#6B4830'); }
+    else if (idx === 4) { skin.setAttribute('fill','#3A7022'); flesh.setAttribute('fill','#D4F0A0'); pit.setAttribute('fill','#9B6E43'); }
+    else if (idx === 5) { skin.setAttribute('fill','#5A3A1A'); flesh.setAttribute('fill','#C8A860'); pit.setAttribute('fill','#4A2810'); }
+    else { skin.setAttribute('fill','#2D5A1B'); flesh.setAttribute('fill','#C8E6A0'); pit.setAttribute('fill','#8B5E3C'); }
+  }
+  document.getElementById('avoBtn').addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); squeezeAvo(); }});
+</script>
+</body>
+</html>

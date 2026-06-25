@@ -1,0 +1,18 @@
+# Cloudflare Pages redirects
+# https://developers.cloudflare.com/pages/configuration/redirects/
+
+# Clean URLs: strip .html extension
+/index          /           301
+/about          /about.html 200
+/blog           /blog.html  200
+
+# Article clean URLs
+/articles/how-to-ripen-avocado-fast     /articles/how-to-ripen-avocado-fast.html    200
+/articles/how-to-store-cut-avocado      /articles/how-to-store-cut-avocado.html     200
+/articles/perfect-guacamole             /articles/perfect-guacamole.html            200
+/articles/how-to-cut-an-avocado         /articles/how-to-cut-an-avocado.html        200
+/articles/avocado-toast-ideas           /articles/avocado-toast-ideas.html          200
+/articles/are-avocados-healthy          /articles/are-avocados-healthy.html         200
+
+# 404 fallback
+/*  /404.html  404

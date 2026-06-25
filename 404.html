@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page not found — avocado.green</title>
+<meta name="description" content="This page has gone a bit overripe. Let's get you back to something fresh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .error-page {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 2rem;
+  }
+  .error-emoji { font-size: 6rem; margin-bottom: 1.5rem; line-height: 1; }
+  .error-code {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 1rem;
+  }
+  .error-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 900;
+    color: var(--skin);
+    margin-bottom: 1rem;
+  }
+  .error-sub {
+    color: var(--muted);
+    max-width: 420px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.7;
+  }
+  .error-links { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+  .btn-primary {
+    background: var(--skin);
+    color: #fff;
+    padding: 0.75rem 1.75rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    transition: background 0.2s;
+  }
+  .btn-primary:hover { background: var(--leaf); }
+  .btn-secondary {
+    border: 1.5px solid var(--line);
+    color: var(--ink);
+    padding: 0.75rem 1.75rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    transition: border-color 0.2s;
+  }
+  .btn-secondary:hover { border-color: var(--leaf); }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="index.html"><span>avo</span>cado.green</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="blog.html">Articles</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+</nav>
+
+<div class="error-page">
+  <div class="error-emoji">🥑</div>
+  <div class="error-code">404 — overripe</div>
+  <h1 class="error-title">This page has gone bad.</h1>
+  <p class="error-sub">Looks like this one got left out too long. Head back to the homepage or check out our articles — there's plenty of fresh content waiting.</p>
+  <div class="error-links">
+    <a href="index.html" class="btn-primary">Back to homepage</a>
+    <a href="blog.html" class="btn-secondary">Browse articles →</a>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-logo">avocado.green</div>
+  <div class="footer-sub">100% avocado. 0% regrets.</div>
+  <ul class="footer-links">
+    <li><a href="blog.html">Articles</a></li>
+    <li><a href="index.html#ripeness">Ripeness</a></li>
+    <li><a href="index.html#ebook">Free Ebook</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+</footer>
+
+</body>
+</html>
